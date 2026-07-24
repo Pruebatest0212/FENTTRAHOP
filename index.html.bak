@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html  >
+<head>
+  <!-- Site made with Mobirise Website Builder v6.1.12, https://mobirise.com -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v6.1.12, mobirise.com">
+    <meta name="viewport" content="width=1280">
+  <link rel="shortcut icon" href="assets/images/fenttrahop-logo-515-e1626727184962.png" type="image/x-icon">
+  <meta name="description" content="">
+  
+  
+  <title>FENTTRAHOP</title>
+  <link rel="stylesheet" href="assets/web/assets/mobirise-icons2/mobirise2.css">
+  <link rel="stylesheet" href="assets/web/assets/mobirise-icons/mobirise-icons.css">
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/animatecss/animate.css">
+  <link rel="stylesheet" href="assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="assets/socicon/css/styles.css">
+  <link rel="stylesheet" href="assets/theme/css/style.css">
+  <link rel="preload" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css?family=Yantramanav:100,300,400,500,700,900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Yantramanav:100,300,400,500,700,900&display=swap"></noscript>
+  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=VKxTIL"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=VKxTIL" type="text/css">
+
+  
+  
+  
+  <link rel="stylesheet" href="assets/custom/css/professional.css">
+  <style>
+    /* Estilos animados para accordion */
+    .accordionStyles .card {
+      border: none;
+      background: transparent;
+      box-shadow: none;
+      margin-bottom: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .accordionStyles .card:hover {
+      transform: translateX(4px);
+    }
+
+    .accordionStyles .card-header {
+      background: transparent;
+      border: none;
+      padding: 0;
+      transition: all 0.3s ease;
+    }
+
+    .accordionStyles .panel-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 16px 18px;
+      background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+      border: 2px solid #e0e0e0;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      text-decoration: none;
+      color: #000000 !important;
+    }
+
+    .accordionStyles .panel-title:hover {
+      background: linear-gradient(135deg, #f0f9ff 0%, #f5f7ff 100%);
+      border-color: #96c11f;
+      box-shadow: 0 8px 20px rgba(150, 193, 31, 0.15);
+      transform: translateY(-2px);
+    }
+
+    .accordionStyles .panel-title.collapsed {
+      color: #000000 !important;
+    }
+
+    .accordionStyles .panel-title:not(.collapsed) {
+      background: linear-gradient(135deg, #96c11f 0%, #7fa81a 100%);
+      border-color: #96c11f;
+      color: #ffffff !important;
+      box-shadow: 0 12px 28px rgba(150, 193, 31, 0.3);
+    }
+
+    .accordionStyles .panel-title:not(.collapsed) .panel-title-edit {
+      color: #ffffff !important;
+    }
+
+    .accordionStyles .panel-title-edit {
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: all 0.3s ease;
+      margin: 0;
+      line-height: 1.4;
+      color: #000000 !important;
+    }
+
+    .accordionStyles .sign {
+      font-size: 20px;
+      margin-left: auto;
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+      color: #96c11f;
+      flex-shrink: 0;
+    }
+
+    .accordionStyles .panel-title:not(.collapsed) .sign {
+      transform: rotate(180deg);
+      color: #ffffff;
+    }
+
+    .accordionStyles .panel-collapse {
+      border-radius: 0 0 12px 12px;
+      animation: expandPanel 0.4s ease both;
+    }
+
+    @keyframes expandPanel {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .accordionStyles .panel-body {
+      background: #fafbfc;
+      padding: 20px 18px;
+      border: 1px solid #e8f0e0;
+      border-top: none;
+      border-radius: 0 0 12px 12px;
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: #444;
+    }
+
+    .accordionStyles .panel-text {
+      margin: 0;
+      color: #2f2438 !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .accordionStyles .panel-title {
+        padding: 14px 14px;
+        font-size: 0.95rem;
+      }
+
+      .accordionStyles .panel-title-edit {
+        font-size: 0.98rem;
+      }
+
+      .accordionStyles .sign {
+        font-size: 18px;
+      }
+
+      .accordionStyles .card:hover {
+        transform: translateX(2px);
+      }
+    }
+
+        /* Navbar active pink for index */
+        .fenttrahop-nav-active,
+        .navbar .nav-link.active {
+                background: #d81b60 !important;
+                color: #ffffff !important;
+                border-radius: 12px;
+                padding: 6px 12px;
+                font-weight: 700;
+        }
+  </style>
+</head>
+<body>
+    
+    <section data-bs-version="5.1" class="menu menu6 cid-vivxuyegZ5" once="menu" id="menu06-2">
+	
+
+... (backup contains full original file content)
